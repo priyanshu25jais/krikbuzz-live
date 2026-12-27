@@ -1,0 +1,26 @@
+{
+  "name": "backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --env-file-if-exists=.env src/server.js",
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "load:ws": "node scripts/load.js",
+    "retry:commentary": "node --env-file-if-exists=.env scripts/retry-commentary.js",
+    "seed:admin": "node --env-file-if-exists=.env src/seed-admin.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.7.6",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^9.13.6",
+    "validator": "^13.15.35",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "mongodb-memory-server-core": "^12.1.0"
+  }
+}

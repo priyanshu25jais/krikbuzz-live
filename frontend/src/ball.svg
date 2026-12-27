@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 320">
+  <defs>
+    <radialGradient id="leather" cx=".34" cy=".26" r=".78">
+      <stop stop-color="#ff967c"/><stop offset=".32" stop-color="#f34b46"/>
+      <stop offset=".72" stop-color="#ac142f"/><stop offset=".94" stop-color="#490e26"/><stop offset="1" stop-color="#962946"/>
+    </radialGradient>
+    <path id="seam" d="M310 52 Q380 160 310 268"/>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="1" fill="#baffcf" opacity=".22"/>
+    </pattern>
+  </defs>
+  <circle cx="310" cy="160" r="204" fill="url(#dots)"/>
+  <g fill="none" stroke="#b5ffac" opacity=".22">
+    <circle cx="310" cy="160" r="142"/><circle cx="310" cy="160" r="175"/>
+    <circle cx="310" cy="160" r="240" stroke-dasharray="2 6"/>
+  </g>
+  <g transform="rotate(-27 310 160)">
+    <path fill="#bdff6d" opacity=".55" d="M0 136H270V118ZM48 198H230V182ZM66 156H240V152Z"/>
+    <ellipse cx="310" cy="160" rx="262" ry="62" fill="none" stroke="#bfff7c"/>
+    <circle cx="310" cy="160" r="108" fill="url(#leather)"/>
+    <g fill="none">
+      <use href="#seam" stroke="#650d26" stroke-width="8"/>
+      <use href="#seam" stroke="#f67562" stroke-width="3"/>
+      <g stroke="#ffddbe" stroke-width="3" stroke-dasharray="5 3">
+        <use href="#seam" x="-15"/><use href="#seam" x="-8"/>
+        <use href="#seam" x="8"/><use href="#seam" x="15"/>
+      </g>
+      <path d="M130 205 Q310 241 490 205" stroke="#bcfa62" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

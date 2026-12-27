@@ -1,0 +1,19 @@
+{
+  "name": "krikbuzz-live",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev:frontend": "npm run dev -w frontend",
+    "dev:backend": "npm run dev -w backend",
+    "build": "npm run build -w frontend",
+    "start": "npm start -w backend",
+    "test": "npm test --workspaces",
+    "qa:browser": "node qa/browser.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1"
+  }
+}
